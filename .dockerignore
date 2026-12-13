@@ -1,0 +1,6 @@
+test/
+*.csv
+train.py
+.git
+.github
+Jenkinsfile

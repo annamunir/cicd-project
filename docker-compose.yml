@@ -1,0 +1,8 @@
+services:
+  cicd-predictor:
+    build: .
+    image: cicd-predictor
+    container_name: cicd_predictor
+    volumes:
+      - ./test/input:/input/data
+      - ./test/output:/output
